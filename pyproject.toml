@@ -1,0 +1,12 @@
+[project]
+name = "energy-simulations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "altair>=5.5.0",
+    "jupyter>=1.1.1",
+    "polars[all]>=1.30.0",
+    "pvlib>=0.13.0",
+]
